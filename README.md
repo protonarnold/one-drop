@@ -6,7 +6,7 @@
 
 ## Play
 
-Open `one-drop.html` in a modern browser. It is a single self-contained HTML file with plain JavaScript and Canvas; it needs no install, images, or libraries.
+Open `index.html` in a modern browser, or use the **Play One Drop online** link above. The game is a single self-contained HTML file with plain JavaScript and Canvas; it needs no install, images, or libraries.
 
 - Move: `A` / `D` or Left / Right arrows
 - Jump: `W`, Up arrow, or Space
