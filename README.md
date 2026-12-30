@@ -1,5 +1,7 @@
 # One Drop
 
+[**Play One Drop online**](https://protonarnold.github.io/one-drop/)
+
 **One Drop** is a monochrome puzzle platformer about the last page of a comic after the printer runs out of ink. Black ink is solid, white is empty, and the player can move the page's remaining ink but cannot create more.
 
 ## Play
